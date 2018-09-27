@@ -6,5 +6,6 @@ http://www.cl.ecei.tohoku.ac.jp/nlp100/
 
 
 
-Akai-Kumakoの結果とかうらやましい。
+Akai-Kumakoの成果とか
+見ていて、うらやましい。
 https://github.com/Akai-Kumako/100knock
